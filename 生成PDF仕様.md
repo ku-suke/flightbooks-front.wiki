@@ -42,4 +42,18 @@ PDFの場合は印刷屋に入稿するものと、そのまま読むものに�
  - 参照先にはリンクを張る
 
 
+# 細かな決め事（エディタ側とも一部プレビューで共有）
 
+## 全般
+Hartijaを導入する
+https://github.com/vladocar/Hartija---CSS-Print-Framework
+
+## Heading
+markedの調整が必要かも
+h1 はページタイトル(ページに対して１つのみ)　
+h2 はエディタ内で #
+h3 はエディタ内で ##
+h4 はエディタ内で ###
+
+CSS のカウンターにより章・節・項番号を自動的に付与
+`counter-reset: content-body N;` Nにはページ番号が入る。
