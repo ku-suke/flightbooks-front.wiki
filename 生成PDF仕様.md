@@ -64,3 +64,12 @@ CSS のカウンターにより章・節・項番号を自動的に付与
 
 - CSSでは実現できないので、Pupeteerで実現する。
 - https://github.com/GoogleChrome/puppeteer/issues/373#issuecomment-354085487
+
+## コードスニペット、キーボード入力表現
+
+コードスニペットはhighlight.jsが作動するが、モノクロ出力をあとで考える必要あり。
+書面の都合上60桁程度で折り返す可能性あり
+
+キーボード入力の解説はこれがあるみたい。ただmdでの表現は難しそう。
+`<span style='font-family:keyboard'>QWERTYUIOP</span>` とかで対応するか。scriptタグ以外は許容する予定
+https://github.com/n-yuji/keyboard-font
